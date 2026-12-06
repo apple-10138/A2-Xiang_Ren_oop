@@ -1,0 +1,7 @@
+bin/
+javadoc-check/
+javadoc-check2/
+*.class
+.vscode/
+park_backup.txt
+corrupt_park.txt
